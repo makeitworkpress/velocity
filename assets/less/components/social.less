@@ -24,4 +24,29 @@
             opacity: 0.8;
         }
     }
+    /* Minimal variation: transparent background, platform color on the icon itself, tighter icon spacing */
+    &.social-minimal {
+        li {
+            margin-right: 2px;
+            &:last-child {
+                margin-right: 0;
+            }
+        }
+        a {
+            background-color: transparent !important;
+        }
+        .email, .telephone { color: @font-color; }
+        .whatsapp { color: #25d366; }
+        .twitter { color: #32CCFE; }
+        .facebook { color: #3B5998; }
+        .linkedin { color: #0274B3; }
+        .pinterest { color: #CB2028; }
+        .github { color: #6e5494; }
+        .reddit { color: #CEE3F8; }
+        .instagram { color: #405de6; }
+        .vimeo { color: #1ab7ea; }
+        .youtube { color: #ff0000; }
+        .behance { color: #1769ff; }
+        .dribble, .dribbble { color: #ea4c89; }
+    }
 }

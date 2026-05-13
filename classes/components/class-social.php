@@ -22,6 +22,7 @@ class Social extends Components {
 
         // Our default variable
         $this->vars = [
+            'minimal'   => false,
             'platforms' => []
         ];
 
@@ -33,6 +34,11 @@ class Social extends Components {
      * @return Void
      */
     public function populate() {
+
+        // Pass through the minimal styling flag from the customizer data
+        if( isset($this->atts['custom']['social_minimal']) && $this->atts['custom']['social_minimal'] ) {
+            $this->vars['minimal'] = true;
+        }
 
         foreach( ['email', 'telephone', 'whatsapp', 'facebook', 'instagram', 'twitter', 'linkedin', 'youtube', 'vimeo', 'pinterest', 'github', 'reddit', 'behance', 'dribbble'] as $network ) {
 

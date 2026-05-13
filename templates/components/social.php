@@ -7,7 +7,7 @@ if( ! $social['platforms'] ) {
     return;
 } ?>
 
-<ul class="social-component">
+<ul class="social-component<?php echo $social['minimal'] ? ' social-minimal' : ''; ?>">
     <?php foreach( $social['platforms'] as $platform => $network ) { ?>
         <li>
             <a class="<?php echo $platform; ?>" href="<?php echo $network['url']; ?>" title="<?php echo $network['name']; ?>" rel="author external" target="_blank">

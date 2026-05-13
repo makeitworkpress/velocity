@@ -49,7 +49,9 @@
         }
         .entry-header {         
             background: @dark-white;
+            border-radius: @space*0.5;
             min-height: 320px;
+            overflow: hidden;
             position: relative; 
             transition: all 350ms ease-out;
             &:hover {
@@ -99,6 +101,7 @@
     }
     /* Generic Styling */
     .entry-image {
+        border-radius: @space*0.5;
         overflow: hidden;  
         img {
             display: block;
