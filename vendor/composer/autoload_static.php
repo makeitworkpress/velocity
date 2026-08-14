@@ -7,7 +7,7 @@ namespace Composer\Autoload;
 class ComposerStaticInit4bbd59ca72075d171ccfa1efe2ac7f4f
 {
     public static $prefixLengthsPsr4 = array (
-        'M' => 
+        'M' =>
         array (
             'MakeitWorkPress\\WP_Updater\\' => 27,
             'MakeitWorkPress\\WP_Register\\' => 28,
@@ -19,27 +19,27 @@ class ComposerStaticInit4bbd59ca72075d171ccfa1efe2ac7f4f
     );
 
     public static $prefixDirsPsr4 = array (
-        'MakeitWorkPress\\WP_Updater\\' => 
+        'MakeitWorkPress\\WP_Updater\\' =>
         array (
             0 => __DIR__ . '/..' . '/makeitworkpress/wp-updater/src',
         ),
-        'MakeitWorkPress\\WP_Register\\' => 
+        'MakeitWorkPress\\WP_Register\\' =>
         array (
             0 => __DIR__ . '/..' . '/makeitworkpress/wp-register/src',
         ),
-        'MakeitWorkPress\\WP_Optimize\\' => 
+        'MakeitWorkPress\\WP_Optimize\\' =>
         array (
             0 => __DIR__ . '/..' . '/makeitworkpress/wp-optimize/src',
         ),
-        'MakeitWorkPress\\WP_Enqueue\\' => 
+        'MakeitWorkPress\\WP_Enqueue\\' =>
         array (
             0 => __DIR__ . '/..' . '/makeitworkpress/wp-enqueue/src',
         ),
-        'MakeitWorkPress\\WP_Custom_Fields\\' => 
+        'MakeitWorkPress\\WP_Custom_Fields\\' =>
         array (
             0 => __DIR__ . '/..' . '/makeitworkpress/wp-custom-fields/src',
         ),
-        'MakeitWorkPress\\WP_Config\\' => 
+        'MakeitWorkPress\\WP_Config\\' =>
         array (
             0 => __DIR__ . '/..' . '/makeitworkpress/wp-config/src',
         ),
