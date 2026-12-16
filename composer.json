@@ -4,11 +4,11 @@
         {
             "type": "vcs",
             "url": "https://github.com/makeitworkpress/wp-config.git"
-        },        
+        },
         {
             "type": "vcs",
             "url": "https://github.com/makeitworkpress/wp-custom-fields.git"
-        },        
+        },
         {
             "type": "vcs",
             "url": "https://github.com/makeitworkpress/wp-enqueue.git"
@@ -16,7 +16,7 @@
         {
             "type": "vcs",
             "url": "https://github.com/makeitworkpress/wp-optimize.git"
-        },        
+        },
         {
             "type": "vcs",
             "url": "https://github.com/makeitworkpress/wp-register.git"
@@ -24,10 +24,10 @@
         {
             "type": "vcs",
             "url": "https://github.com/makeitworkpress/wp-updater.git"
-        }                
+        }
     ],
     "require": {
-        "php": ">=5.3",
+        "php": ">=7.1",
         "makeitworkpress/wp-config": "dev-master",
         "makeitworkpress/wp-custom-fields": "dev-master",
         "makeitworkpress/wp-enqueue": "dev-master",
@@ -42,6 +42,6 @@
             "email": "hello@makeitworkpress.com",
             "homepage": "https://makeitworkpress.com"
 
-        } 
-    ]         
+        }
+    ]
 }
