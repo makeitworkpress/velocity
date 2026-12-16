@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "ce5fb363f38472de30781d47df375adc",
+    "content-hash": "840c40caeb2c40844acf263cda7d4f7d",
     "packages": [
         {
             "name": "makeitworkpress/wp-config",
@@ -273,7 +273,7 @@
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
-        "php": ">=5.3"
+        "php": ">=7.1"
     },
     "platform-dev": {},
     "plugin-api-version": "2.11.0"
