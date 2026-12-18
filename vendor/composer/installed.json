@@ -187,18 +187,18 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/makeitworkpress/wp-register.git",
-                "reference": "341b1f85523a07e6a1c46d8e375be227e374c30a"
+                "reference": "6bcb35bf6c112816f5cb9a130a7857c2a557cfd4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/makeitworkpress/wp-register/zipball/341b1f85523a07e6a1c46d8e375be227e374c30a",
-                "reference": "341b1f85523a07e6a1c46d8e375be227e374c30a",
+                "url": "https://api.github.com/repos/makeitworkpress/wp-register/zipball/6bcb35bf6c112816f5cb9a130a7857c2a557cfd4",
+                "reference": "6bcb35bf6c112816f5cb9a130a7857c2a557cfd4",
                 "shasum": ""
             },
             "require": {
                 "php": ">=7.1"
             },
-            "time": "2026-12-16T16:08:03+00:00",
+            "time": "2026-12-16T19:09:43+00:00",
             "default-branch": true,
             "type": "library",
             "installation-source": "dist",
