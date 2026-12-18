@@ -3,7 +3,7 @@
         'name' => 'makeitworkpress/velocity',
         'pretty_version' => 'dev-master',
         'version' => 'dev-master',
-        'reference' => '1d20315c201fc49e770380b019eeca9f9c8216c5',
+        'reference' => '38214d79eae4ad15cd9027ee3c3ecbeb08e1e417',
         'type' => 'library',
         'install_path' => __DIR__ . '/../../',
         'aliases' => array(),
@@ -13,7 +13,7 @@
         'makeitworkpress/velocity' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => '1d20315c201fc49e770380b019eeca9f9c8216c5',
+            'reference' => '38214d79eae4ad15cd9027ee3c3ecbeb08e1e417',
             'type' => 'library',
             'install_path' => __DIR__ . '/../../',
             'aliases' => array(),
@@ -66,7 +66,7 @@
         'makeitworkpress/wp-register' => array(
             'pretty_version' => 'dev-master',
             'version' => 'dev-master',
-            'reference' => '341b1f85523a07e6a1c46d8e375be227e374c30a',
+            'reference' => '6bcb35bf6c112816f5cb9a130a7857c2a557cfd4',
             'type' => 'library',
             'install_path' => __DIR__ . '/../makeitworkpress/wp-register',
             'aliases' => array(
