@@ -6,7 +6,6 @@ $vendorDir = dirname(__DIR__);
 $baseDir = dirname($vendorDir);
 
 return array(
-    'MakeitWorkPress\\WP_Updater\\' => array($vendorDir . '/makeitworkpress/wp-updater/src'),
     'MakeitWorkPress\\WP_Register\\' => array($vendorDir . '/makeitworkpress/wp-register/src'),
     'MakeitWorkPress\\WP_Optimize\\' => array($vendorDir . '/makeitworkpress/wp-optimize/src'),
     'MakeitWorkPress\\WP_Enqueue\\' => array($vendorDir . '/makeitworkpress/wp-enqueue/src'),
