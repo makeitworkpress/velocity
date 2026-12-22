@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "840c40caeb2c40844acf263cda7d4f7d",
+    "content-hash": "c20fcbed594043e1c8349b43b3c43e58",
     "packages": [
         {
             "name": "makeitworkpress/wp-config",
@@ -54,12 +54,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/makeitworkpress/wp-custom-fields.git",
-                "reference": "e0e4a137a5a6e482284295efdb821518306df44f"
+                "reference": "543cf5e650b05050a1e568dccd6a601876216d76"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/makeitworkpress/wp-custom-fields/zipball/e0e4a137a5a6e482284295efdb821518306df44f",
-                "reference": "e0e4a137a5a6e482284295efdb821518306df44f",
+                "url": "https://api.github.com/repos/makeitworkpress/wp-custom-fields/zipball/543cf5e650b05050a1e568dccd6a601876216d76",
+                "reference": "543cf5e650b05050a1e568dccd6a601876216d76",
                 "shasum": ""
             },
             "require": {
@@ -88,7 +88,7 @@
                 "source": "https://github.com/makeitworkpress/wp-custom-fields/tree/master",
                 "issues": "https://github.com/makeitworkpress/wp-custom-fields/issues"
             },
-            "time": "2026-12-19T13:21:16+00:00"
+            "time": "2026-12-22T08:21:58+00:00"
         },
         {
             "name": "makeitworkpress/wp-enqueue",
@@ -96,12 +96,12 @@
             "source": {
                 "type": "git",
                 "url": "https://github.com/makeitworkpress/wp-enqueue.git",
-                "reference": "fa77abc9281b92fa2f3cb7040845d4c34abe198a"
+                "reference": "c2817535e1e4025b9d497766f86b6644a3d487ea"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/makeitworkpress/wp-enqueue/zipball/fa77abc9281b92fa2f3cb7040845d4c34abe198a",
-                "reference": "fa77abc9281b92fa2f3cb7040845d4c34abe198a",
+                "url": "https://api.github.com/repos/makeitworkpress/wp-enqueue/zipball/c2817535e1e4025b9d497766f86b6644a3d487ea",
+                "reference": "c2817535e1e4025b9d497766f86b6644a3d487ea",
                 "shasum": ""
             },
             "require": {
@@ -127,10 +127,10 @@
             "description": "This class is a usefull wrapper for easily enqueing scripts and styles.",
             "homepage": "https://github.com/makeitworkpress/wp-enqueue",
             "support": {
-                "source": "https://github.com/makeitworkpress/wp-enqueue/tree/development",
+                "source": "https://github.com/makeitworkpress/wp-enqueue/tree/master",
                 "issues": "https://github.com/makeitworkpress/wp-enqueue/issues"
             },
-            "time": "2026-12-19T19:16:20+00:00"
+            "time": "2026-12-21T09:36:55+00:00"
         },
         {
             "name": "makeitworkpress/wp-optimize",
@@ -273,7 +273,7 @@
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
-        "php": ">=7.1"
+        "php": ">=8.3"
     },
     "platform-dev": {},
     "plugin-api-version": "2.11.0"

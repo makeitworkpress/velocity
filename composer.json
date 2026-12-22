@@ -27,7 +27,7 @@
         }
     ],
     "require": {
-        "php": ">=7.1",
+        "php": ">=8.3",
         "makeitworkpress/wp-config": "dev-master",
         "makeitworkpress/wp-custom-fields": "dev-master",
         "makeitworkpress/wp-enqueue": "dev-master",
